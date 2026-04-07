@@ -1,0 +1,12 @@
+
+[project]
+name = "openenv-customer-support"
+version = "1.0.0"
+description = "OpenEnv Customer Support Environment"
+authors = [{name="Poojitha"}]
+dependencies = [
+    "pydantic",
+    "openai",
+    "fastapi",
+    "uvicorn"
+]
